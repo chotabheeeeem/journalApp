@@ -5,7 +5,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>2.7.16</version>
+ 		<version>3.3.6</version>
 		<relativePath/>
 	</parent>
 	<groupId>net.engineeringdigest</groupId>
@@ -14,8 +14,8 @@
 	<name>Journal App</name>
 	<description>E2EE Journal App</description>
 	<properties>
-		<java.version>1.8</java.version>
-		<sonar.organization>engineering-digest</sonar.organization>
+		<java.version>21</java.version>
+		<sonar.organization>swabhimaandash</sonar.organization>
 		<sonar.host.url>https://sonarcloud.io</sonar.host.url>
 	</properties>
 	<dependencies>
@@ -80,6 +80,15 @@
 
 	<build>
 		<plugins>
+			<!-- Ensure compilation target is Java 21 -->
+			<plugin>
+				<groupId>org.apache.maven.plugins</groupId>
+				<artifactId>maven-compiler-plugin</artifactId>
+				<version>3.11.0</version>
+				<configuration>
+					<release>21</release>
+				</configuration>
+			</plugin>
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>
